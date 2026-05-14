@@ -23,6 +23,10 @@ jobs:
           python -m pip install --upgrade pip
           pip install --index-url https://download.pytorch.org/whl/cpu torch
           pip install -r requirements.txt
+          # Ensure a compatible accelerate is installed
+          pip install --upgrade "accelerate>=0.27"
+          # debug: print installed versions
+          pip show accelerate transformers
 
       - name: Run lab pipeline on smoke fixture
         env:
