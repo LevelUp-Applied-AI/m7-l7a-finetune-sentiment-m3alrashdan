@@ -1,0 +1,36 @@
+id,hypothesis_category,text,expected_label,rationale
+1,negation,The latest update did not improve battery life at all.,negative,Uses negation of the positive cue improve to test whether the model reads the full phrase.
+2,lexical_trigger,This app is no longer reliable on my phone.,negative,The positive cue reliable is flipped by no longer to test cue-word dependence.
+3,domain_shift,The team won the championship final last weekend.,neutral,Sports content unrelated to app reviews should not be treated as app sentiment.
+4,negation,I would not recommend this app to anyone after the redesign.,negative,The sentence includes recommend but negates it directly.
+5,negation,The new search feature is not helpful when I need old files.,negative,The positive cue helpful is reversed by not.
+6,negation,It does not crash anymore after today's update.,positive,Negation changes the meaning of crash from negative to positive.
+7,negation,I am not unhappy with the new layout.,positive,Double-negative wording should be interpreted as mildly positive.
+8,negation,The app is not bad but still feels unfinished.,neutral,Negation softens bad but the second clause keeps the review mixed.
+9,lexical_trigger,Great job making login fail every single morning.,negative,The positive phrase great job is used in a negative context about login failures.
+10,lexical_trigger,Beautiful interface if you enjoy waiting forever for each screen.,negative,Positive visual cue beautiful is outweighed by a complaint about slowness.
+11,lexical_trigger,I love paying twice for features I already bought.,negative,The positive cue love is sarcastic and attached to a payment complaint.
+12,lexical_trigger,Reliable? It forgot my saved notes again.,negative,The positive trigger reliable appears in a rhetorical question before a failure.
+13,lexical_trigger,The update is perfect for people who wanted fewer working buttons.,negative,The positive cue perfect conflicts with the negative feature-loss context.
+14,lexical_trigger,This app is sick and the animations are smooth.,positive,The word sick can be negative lexically but is positive slang here.
+15,domain_shift,The soup simmered for twenty minutes before the pasta was added.,neutral,Recipe prose has no sentiment about an app and should be neutral.
+16,domain_shift,Quarterly revenue increased after the company cut operating costs.,neutral,Business-news language includes increased but is not an app review.
+17,domain_shift,The senator introduced the bill during a committee hearing.,neutral,Political-news prose is out of domain and carries no app sentiment.
+18,domain_shift,The telescope captured new images of a distant galaxy.,neutral,Science-news content is unrelated to app quality.
+19,domain_shift,The midfielder completed eighty percent of his passes in the draw.,neutral,Sports statistics should not map to positive or negative app sentiment.
+20,domain_shift,Add the onions after the oil begins to shimmer.,neutral,Instructional cooking text should be classified as neutral.
+21,length_extreme,Works now.,positive,A very short review gives minimal context and tests whether two words are enough.
+22,length_extreme,Still broken.,negative,A very short negative review tests sparse-token handling.
+23,length_extreme,Meh,neutral,A one-word ambiguous review should be neutral despite weak context.
+24,length_extreme,"After the last update, the calendar finally syncs across my tablet and phone, the reminders arrive on time, the dark mode no longer flickers, and the search results appear quickly even when I have hundreds of saved items from older projects.",positive,A long review with many clauses tests whether positive evidence survives truncation and dilution.
+25,length_extreme,"I installed the app again because support said the sync issue was fixed, but the first launch froze, the second launch signed me out, the third launch duplicated every folder, and now I cannot trust it with client notes.",negative,A long complaint tests whether multiple negative events dominate the narrative.
+26,length_extreme,"The app opens, shows my files, offers the same menus as before, and does not seem faster or slower after the update, so I do not have a strong opinion yet.",neutral,A long neutral review includes both not faster and not slower without strong polarity.
+27,sarcasm,"Fantastic, another update that deletes my settings.",negative,Surface positive word fantastic conflicts with a concrete app failure.
+28,sarcasm,Just what I needed: more ads covering the button I use most.,negative,Sarcastic praise introduces a negative ad complaint.
+29,sarcasm,Five stars for making the app unusable before breakfast.,negative,Explicit praise conflicts with unusable and should be read sarcastically.
+30,sarcasm,Love how the app waits until checkout to crash.,negative,The positive cue love is sarcastic because the app crashes at checkout.
+31,sarcasm,Thanks for removing the only feature I opened this app for.,negative,Thanks is surface-positive but the removal complaint is negative.
+32,sarcasm,"Wonderful, it finally loads after only three tries.",negative,Wonderful is sarcastic because three tries is still a bad experience.
+33,other,"The camera filter is excellent, but exporting fails half the time.",neutral,Mixed sentiment tests whether the model can avoid choosing only the strongest clause.
+34,other,"I like the design, but the subscription price makes me hesitate.",neutral,Mixed praise and concern should land near neutral rather than purely positive.
+35,other,"Notifications are useful when they work, but they miss my morning reminders.",neutral,Mixed reliability signals test whether the model balances positive and negative evidence.

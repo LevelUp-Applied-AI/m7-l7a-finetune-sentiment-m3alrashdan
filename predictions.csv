@@ -1,0 +1,13 @@
+text,label,predicted_label,predicted_probability
+kills the tree even though i'm only in the app.,negative,negative,0.8920969367027283
+cannot open it any more,negative,negative,0.9400041103363037
+i think tim needs to get an ipad if he's complaining about a doc with <number> 's of pages on his phone? clean the cobwebs out of your wallet!,neutral,neutral,0.6695129871368408
+good apps for photo editing,positive,positive,0.6618671417236328
+i will use the app but only in the <url> let's <url> hope this helps,neutral,positive,0.582554817199707
+very useful to book hotels,positive,positive,0.8945592045783997
+"it would be cooler if you could mix and match the pants, shoes, shirts, jackets, etc. instead of having to choose from predetermined outfits. i want to make my own outfit!",positive,positive,0.6702562570571899
+"love being able to edit the raw photos my galaxy s <number> edge takes. much more convenient to edit on phone then in desktop lightroom. only problem i have is raw photos don't show up in app right away, seems i have to restart the phone for them to index, force closing the app and reopening doesn't work.",positive,positive,0.8525604009628296
+way too many advertisements,positive,negative,0.7354339361190796
+needs graduated filter/local adjustment asap!,neutral,neutral,0.8109018206596375
+"there is no way to search or jump to the pages i want. so, in a <number> page document, i have to page down until i get to where i want. very poor!",neutral,negative,0.963292121887207
+it's better than the other photo editors,neutral,positive,0.6420441269874573
